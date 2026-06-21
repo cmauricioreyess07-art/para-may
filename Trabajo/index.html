@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Para Mayte</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="stars-bg"></div>
+  <div class="soft-glow"></div>
+  <div class="nebula-layer nebula-one" aria-hidden="true"></div>
+  <div class="nebula-layer nebula-two" aria-hidden="true"></div>
+  <div class="twinkle-layer" id="twinkleLayer" aria-hidden="true"></div>
+  <div class="shooting-stars" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+  <div class="travel-overlay" aria-hidden="true"><div class="travel-starfield"></div><p>Navegando entre estrellas...</p></div>
+
+  <main id="app">
+    <section class="screen active" id="welcome">
+      <div class="content center">
+        <p class="eyebrow">Un pequeño detalle</p>
+        <h1>Quizá nunca imaginaste que inspirarías algo así.</h1>
+        <p class="fade-text delay-1">Pensé en ti cuando hice esto.</p>
+        <p class="experience-note delay-1">Para verlo mejor, presiona <strong>F11</strong> y deja que la pantalla se llene de estrellas.</p>
+        <button class="primary-btn delay-2" data-next="rose">✨ Comenzar</button>
+      </div>
+    </section>
+
+    <section class="screen" id="rose">
+      <div class="content rose-content">
+        <p class="line-text">Quería regalarte una rosa...</p>
+        <p class="line-text delay-1">pero pensé que sería más especial si la veía nacer.</p>
+
+        <div class="rose-wrap" aria-label="Rosa dibujándose">
+          <svg viewBox="0 0 300 430" class="rose-svg">
+            <path class="draw stem" d="M151 399 C149 330 150 265 151 205" />
+            <path class="draw leaf leaf-left" d="M149 318 C101 291 82 251 70 221 C111 226 143 248 151 287" />
+            <path class="draw leaf leaf-right" d="M153 350 C204 322 224 281 234 252 C190 255 161 283 153 321" />
+
+            <path class="draw petal p1 interactive-petal" data-word="Amable" data-phrase="Porque haces más ligeros los días de quienes te rodean." d="M151 195 C130 173 129 142 151 123 C173 142 172 173 151 195" />
+            <path class="draw petal p2 interactive-petal" data-word="Auténtica" data-phrase="Porque no necesitas parecerte a nadie para llamar la atención." d="M151 199 C111 185 95 150 110 119 C144 125 161 158 151 199" />
+            <path class="draw petal p3 interactive-petal" data-word="Encantadora" data-phrase="Porque hay algo en ti que se queda sin pedir permiso." d="M151 199 C191 185 207 150 192 119 C158 125 141 158 151 199" />
+            <path class="draw petal p4 interactive-petal" data-word="Especial" data-phrase="Porque no todos inspiran algo así." d="M151 205 C101 207 69 179 72 139 C111 132 145 156 151 205" />
+            <path class="draw petal p5 interactive-petal" data-word="Valiente" data-phrase="Porque a veces eres más fuerte de lo que crees." d="M151 205 C201 207 233 179 230 139 C191 132 157 156 151 205" />
+            <path class="draw petal p6" d="M151 210 C113 232 74 224 51 194 C86 174 130 177 151 210" />
+            <path class="draw petal p7" d="M151 210 C189 232 228 224 251 194 C216 174 172 177 151 210" />
+            <path class="draw petal p8" d="M151 212 C125 235 95 244 70 237 C90 270 130 277 151 246" />
+            <path class="draw petal p9" d="M151 212 C177 235 207 244 232 237 C212 270 172 277 151 246" />
+            <path class="draw petal center-petal" d="M151 193 C140 181 141 161 151 151 C161 161 162 181 151 193" />
+          </svg>
+
+          <!-- Zonas grandes para que el toque funcione bien en celular -->
+          <button class="petal-zone zone-1" data-index="0" data-word="Amable" data-phrase="Porque haces más ligeros los días de quienes te rodean." aria-label="Pétalo amable"></button>
+          <button class="petal-zone zone-2" data-index="1" data-word="Auténtica" data-phrase="Porque no necesitas parecerte a nadie para llamar la atención." aria-label="Pétalo auténtica"></button>
+          <button class="petal-zone zone-3" data-index="2" data-word="Encantadora" data-phrase="Porque hay algo en ti que se queda sin pedir permiso." aria-label="Pétalo encantadora"></button>
+          <button class="petal-zone zone-4" data-index="3" data-word="Especial" data-phrase="Porque no todos inspiran algo así." aria-label="Pétalo especial"></button>
+          <button class="petal-zone zone-5" data-index="4" data-word="Valiente" data-phrase="Porque a veces eres más fuerte de lo que crees." aria-label="Pétalo valiente"></button>
+
+          <button class="rose-word word-1" data-index="0" data-word="Amable" data-phrase="Porque haces más ligeros los días de quienes te rodean.">Amable</button>
+          <button class="rose-word word-2" data-index="1" data-word="Auténtica" data-phrase="Porque no necesitas parecerte a nadie para llamar la atención.">Auténtica</button>
+          <button class="rose-word word-3" data-index="2" data-word="Encantadora" data-phrase="Porque hay algo en ti que se queda sin pedir permiso.">Encantadora</button>
+          <button class="rose-word word-4" data-index="3" data-word="Especial" data-phrase="Porque no todos inspiran algo así.">Especial</button>
+          <button class="rose-word word-5" data-index="4" data-word="Valiente" data-phrase="Porque a veces eres más fuerte de lo que crees.">Valiente</button>
+
+          <div class="rose-shine"></div>
+          <div class="grass-patch" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+            <span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+          <button class="rose-secret-center" id="roseSecretCenter" aria-label="Secreto de la rosa"></button>
+        </div>
+
+        <div class="rose-message" id="roseMessage">
+          <p>Las cosas bonitas suelen tomar tiempo.</p>
+          <p>Y algunas personas también.</p>
+        </div>
+
+        <blockquote class="quote hidden" id="princeQuote">
+          “Fue el tiempo que pasaste con tu rosa lo que la hizo tan importante.”
+          <span>— El Principito</span>
+        </blockquote>
+
+        <p class="petal-hint hidden" id="petalButtons">Toca una palabra sobre la rosa.</p>
+
+        <div class="petal-choice-panel hidden" id="petalChoicePanel">
+          <button class="petal-choice" data-index="0" data-word="Amable" data-phrase="Porque haces más ligeros los días de quienes te rodean.">Amable</button>
+          <button class="petal-choice" data-index="1" data-word="Auténtica" data-phrase="Porque no necesitas parecerte a nadie para llamar la atención.">Auténtica</button>
+          <button class="petal-choice" data-index="2" data-word="Encantadora" data-phrase="Porque hay algo en ti que se queda sin pedir permiso.">Encantadora</button>
+          <button class="petal-choice" data-index="3" data-word="Especial" data-phrase="Porque no todos inspiran algo así.">Especial</button>
+          <button class="petal-choice" data-index="4" data-word="Valiente" data-phrase="Porque a veces eres más fuerte de lo que crees.">Valiente</button>
+        </div>
+
+        <div class="floating-phrase" id="petalPhrase">Cuando la rosa termine, toca un pétalo.</div>
+        <button class="primary-btn hidden" id="roseNext" data-next="moon">🌙 Seguir</button>
+      </div>
+    </section>
+
+    <section class="screen" id="moon">
+      <div class="content center">
+        <p class="eyebrow">La luna</p>
+        <h2>Hay personas que iluminan sin darse cuenta.</h2>
+        <div class="moon" id="moonBall"></div>
+        <p class="hint">Toca la luna</p>
+        <p class="big-phrase" id="moonPhrase">Algunas noches tienen luna.</p>
+        <button class="primary-btn hidden" id="moonNext" data-next="galaxy">✨ Seguir</button>
+      </div>
+    </section>
+
+    <section class="screen" id="galaxy">
+      <div class="content center">
+        <p class="eyebrow">Galaxia</p>
+        <h2>Muchos idiomas intentaron describir algo bonito...</h2>
+        <div class="word-galaxy" id="wordGalaxy"></div>
+        <p class="big-phrase" id="galaxyPhrase">Toca las estrellas.</p>
+        <button class="primary-btn hidden" id="galaxyNext" data-next="constellation">🌟 Seguir</button>
+      </div>
+    </section>
+
+    <section class="screen" id="constellation">
+      <div class="content center">
+        <p class="eyebrow">Constelación</p>
+        <h2>La constelación de lo que veo en ti</h2>
+        <div class="constellation-box" id="constellationBox">
+          <svg class="constellation-lines" viewBox="0 0 320 260">
+            <polyline id="constellationPath" points="48,210 90,58 160,188 230,58 272,210" />
+          </svg>
+          <button class="star-point" style="left: 15%; top: 80%;" data-title="Tu sonrisa" data-text="Tiene la extraña habilidad de mejorar cualquier día.">✦</button>
+          <button class="star-point" style="left: 28%; top: 23%;" data-title="Tus ojos cafés" data-text="Hay algo en ellos que siempre logra llamar mi atención.">✦</button>
+          <button class="star-point" style="left: 50%; top: 72%;" data-title="Tu forma de ser" data-text="Es imposible ignorar cuando alguien es genuino.">✦</button>
+          <button class="star-point" style="left: 72%; top: 23%;" data-title="Tu intensidad" data-text="Sientes las cosas de verdad, sin medias tintas.">✦</button>
+          <button class="star-point" style="left: 85%; top: 80%;" data-title="Tu fortaleza" data-text="Aunque a veces no la veas, está ahí.">✦</button>
+        </div>
+        <div class="constellation-words" id="constellationWords"></div>
+        <p class="hint constellation-hint" id="constellationHint">Toca las estrellas para descubrir la constelación.</p>
+        <div class="card" id="constellationText">Cada estrella guarda algo que veo en ti...</div>
+        <h1 class="mayte-name hidden" id="mayteName">MAYTE</h1>
+        <button class="primary-btn hidden" id="constellationNext" data-next="sky">🌌 Seguir</button>
+      </div>
+    </section>
+
+    <section class="screen" id="sky">
+      <div class="content center sky-content">
+        <p class="eyebrow">Pequeños detalles</p>
+        <h2>Hay cosas que solo aparecen cuando se observan con atención.</h2>
+        <div class="click-sky" id="clickSky"></div>
+        <p class="big-phrase" id="skyPhrase">Y siento que aún me falta mucho por descubrir de ti.</p>
+        <button class="primary-btn hidden" id="skyNext" data-next="final">Ir al final</button>
+      </div>
+    </section>
+
+    <section class="screen" id="final">
+      <div class="content center">
+        <div class="final-card-wrap">
+          <div class="final-star" id="finalStar">✦</div>
+          <p class="hint final-hint">Toca la estrella</p>
+        </div>
+        <div class="final-lines" id="finalLines"></div>
+        <h1 class="final-question hidden" id="finalQuestion">¿Qué te pareció este pequeño detalle?</h1>
+        <p class="final-sub hidden" id="finalSub">La verdad me gustaría saber qué pensaste mientras recorrías este pequeño universo. Si te gustó, si te sorprendió o si hubo alguna parte que te sacó una sonrisa, cuéntame qué te pareció.</p>
+        <button class="surprise-corner hidden" id="surpriseCorner" data-next="heart">¿Sorpresa?</button>
+      </div>
+    </section>
+
+    <section class="screen" id="heart">
+      <div class="content center heart-content">
+        <p class="eyebrow">Sorpresa</p>
+        <div class="heart-stage" id="heartStage">
+          <div class="heart-particles" aria-hidden="true"></div>
+          <svg class="draw-heart" viewBox="0 0 320 300" aria-label="Corazón dibujándose">
+            <path id="heartPath" d="M160 266 C70 204 34 151 54 94 C70 47 123 43 160 93 C197 43 250 47 266 94 C286 151 250 204 160 266" />
+          </svg>
+          <div class="heart-orbit" id="heartWords">
+            <span>Hermosa</span><span>Amable</span><span>Auténtica</span><span>Encantadora</span><span>Especial</span><span>Valiente</span>
+          </div>
+          <h1 class="heart-name hidden" id="heartName">MAYTE</h1>
+        </div>
+        <div class="heart-message hidden" id="heartMessage"></div>
+        <h1 class="look-at-me hidden" id="lookAtMe">Voltea a verme</h1>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
